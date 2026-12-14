@@ -1,0 +1,39 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="ru.alyona.circles"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="34" />
+10
+11    <application
+11-->C:\AndroidProjects\ColoredBalls\app\src\main\AndroidManifest.xml:2:5-9:19
+12        android:debuggable="true"
+13        android:extractNativeLibs="false"
+14        android:label="Цветные кружки"
+14-->C:\AndroidProjects\ColoredBalls\app\src\main\AndroidManifest.xml:2:18-48
+15        android:testOnly="true"
+16        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+16-->C:\AndroidProjects\ColoredBalls\app\src\main\AndroidManifest.xml:2:49-112
+17        <activity
+17-->C:\AndroidProjects\ColoredBalls\app\src\main\AndroidManifest.xml:3:9-8:20
+18            android:name="ru.alyona.circles.MainActivity"
+18-->C:\AndroidProjects\ColoredBalls\app\src\main\AndroidManifest.xml:3:19-47
+19            android:exported="true" >
+19-->C:\AndroidProjects\ColoredBalls\app\src\main\AndroidManifest.xml:3:48-71
+20            <intent-filter>
+20-->C:\AndroidProjects\ColoredBalls\app\src\main\AndroidManifest.xml:4:13-7:29
+21                <action android:name="android.intent.action.MAIN" />
+21-->C:\AndroidProjects\ColoredBalls\app\src\main\AndroidManifest.xml:5:17-68
+21-->C:\AndroidProjects\ColoredBalls\app\src\main\AndroidManifest.xml:5:25-66
+22
+23                <category android:name="android.intent.category.LAUNCHER" />
+23-->C:\AndroidProjects\ColoredBalls\app\src\main\AndroidManifest.xml:6:17-76
+23-->C:\AndroidProjects\ColoredBalls\app\src\main\AndroidManifest.xml:6:27-74
+24            </intent-filter>
+25        </activity>
+26    </application>
+27
+28</manifest>
